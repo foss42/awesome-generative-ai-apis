@@ -102,6 +102,7 @@ You can start contributing by adding the following:
 | [TeamoRouter](https://teamorouter.cn) | [Link](https://teamorouter.cn/docs) | LLM API gateway with OpenAI-compatible endpoints plus a native Anthropic Messages API — Claude Code and Codex connect by changing only the base URL |
 | [Bifrost](https://www.getmaxim.ai/bifrost) | [Link](https://docs.getbifrost.ai/) | Go-native, OpenAI-compatible AI gateway with multi-provider routing, automatic failover, load balancing, guardrails, MCP gateway support, and built-in logs, metrics, and tracing |
 | [Standard Compute](https://standardcompute.com) | [Link](https://docs.standardcompute.com) | LLM gateway with one OpenAI-compatible API (plus Anthropic Messages) that routes each step to the cheapest capable model, with automatic fallback and opt-in Europe/US processing rules |
+| [Code By AI](https://www.codebyai.net) | [Link](https://www.codebyai.net/docs) | One API key and balance for Claude, GPT/Codex and Gemini coding agents via Anthropic Messages, OpenAI Responses/Chat Completions and Gemini; pay-per-token from about 1/6 of official prices |
 
 ## Other AI Tools
 
