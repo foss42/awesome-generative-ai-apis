@@ -78,6 +78,7 @@ You can start contributing by adding the following:
 
 | Project Homepage    | Docs Link  | Description (2 lines max)  |
 |:-----------|:------|:-------------|
+| [AkaRouter](https://aka.ai.id) | [Link](https://aka.ai.id) | Indonesian AI API gateway with OpenAI/Anthropic-compatible endpoints for 71 active models; pay-per-token top-ups in Indonesian Rupiah from Rp10,000, no credit card required |
 | [Vercel AI Gateway](https://vercel.com/ai-gateway) | [Link](https://vercel.com/docs/ai-gateway) | Unified API endpoint across multiple AI model providers; supports model switching, fallback, spend monitoring, and OpenAI-compatible endpoints |
 | [OmniRoute](https://github.com/diegosouzapw/OmniRoute) | [Link](https://github.com/diegosouzapw/OmniRoute) | Self-hostable AI gateway with 4-tier cascading fallback and multi-provider load balancing. Supports 200+ models across OpenAI, Anthropic, Google, and local providers via OpenAI-compatible API |
 | [Glio](https://glio.io/) | [Link](https://glio.io/docs/api/) | Unified API for the most cost-effective access to 50+ SOTA models. Kling, NanoBanana, Sora2, Veo3, Suno, ElevenLabs and more |
