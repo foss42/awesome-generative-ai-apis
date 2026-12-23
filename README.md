@@ -107,6 +107,8 @@ You can start contributing by adding the following:
 | Project Homepage    | Docs | Description (2 lines max)  |
 |:-----------|:------|:-------------|
 | [GEOScore](https://geoscoreai.com) | [Link](https://geoscoreai.com/tools/robots-txt-generator) | Free AI search visibility scanner that checks if your site can be found by ChatGPT, Perplexity, Claude & Gemini. Includes AI Robots.txt Generator and AI Crawler Checker |
+| [MakeAIVideo](https://makeaivideo.ai) | [Link](https://makeaivideo.ai) | Browser-based AI video generator for turning prompts and scripts into short-form marketing and social videos. |
+| [PostEverywhere](https://posteverywhere.ai) | [Link](https://posteverywhere.ai) | Cross-platform social media scheduling and AI content publishing platform. |
 | [Humanizer PRO](https://texthumanizer.pro) | [Link](https://github.com/khadinakbaronline/humanizer-pro-mcp) | Humanizer PRO API transforms AI-generated text into natural human-like writing and provides AI detection analysis tools |
 | [Prompeteer.ai](https://prompeteer.ai) | [Link](https://prompeteer.ai/connect) | REST API to generate, score, and optimize AI prompts for 140+ platforms. Features Prompt Score quality analysis across 16 dimensions and PromptDrive auto-save cloud library |
 | [Arch Tools](https://archtools.dev/) | [Link](https://archtools.dev/docs) | The first x402 API hub — 58+ AI tools for search, scraping, analysis, and generation with native Coinbase x402 crypto payments on 15+ chains. MCP compatible |
