@@ -107,6 +107,7 @@ You can start contributing by adding the following:
 | Project Homepage    | Docs | Description (2 lines max)  |
 |:-----------|:------|:-------------|
 | [GEOScore](https://geoscoreai.com) | [Link](https://geoscoreai.com/tools/robots-txt-generator) | Free AI search visibility scanner that checks if your site can be found by ChatGPT, Perplexity, Claude & Gemini. Includes AI Robots.txt Generator and AI Crawler Checker |
+| [WareRushAI B2B Wholesale Marketplace](https://warerushai.com/solutions/b2b-wholesale-marketplace) | [Link](https://warerushai.com/guide/developers/mcp-connector) | European B2B wholesale marketplace and AI-native e-commerce ERP/WMS with OAuth 2.1 MCP server (`com.warerushai/warerushai`), custom tier pricing, instant catalog sync, and 0% GMV commission |
 | [Humanizer PRO](https://texthumanizer.pro) | [Link](https://github.com/khadinakbaronline/humanizer-pro-mcp) | Humanizer PRO API transforms AI-generated text into natural human-like writing and provides AI detection analysis tools |
 | [Prompeteer.ai](https://prompeteer.ai) | [Link](https://prompeteer.ai/connect) | REST API to generate, score, and optimize AI prompts for 140+ platforms. Features Prompt Score quality analysis across 16 dimensions and PromptDrive auto-save cloud library |
 | [Arch Tools](https://archtools.dev/) | [Link](https://archtools.dev/docs) | The first x402 API hub — 58+ AI tools for search, scraping, analysis, and generation with native Coinbase x402 crypto payments on 15+ chains. MCP compatible |
