@@ -102,7 +102,7 @@ You can start contributing by adding the following:
 | [TeamoRouter](https://teamorouter.cn) | [Link](https://teamorouter.cn/docs) | LLM API gateway with OpenAI-compatible endpoints plus a native Anthropic Messages API — Claude Code and Codex connect by changing only the base URL |
 | [Bifrost](https://www.getmaxim.ai/bifrost) | [Link](https://docs.getbifrost.ai/) | Go-native, OpenAI-compatible AI gateway with multi-provider routing, automatic failover, load balancing, guardrails, MCP gateway support, and built-in logs, metrics, and tracing |
 | [9RouterX](https://9routerx.yanstd.dev) | [Link](https://9routerx.yanstd.dev/docs) | Open-source self-hosted LLM gateway in a single Go binary routing OpenAI, Anthropic, and Responses requests across 416 provider entries (248 free models) with automatic failover, reversible compaction, and per-key budgets |
-| [SuperToken](https://std.ai.id) | [Link](https://std.ai.id/docs) | Prepaid AI API marketplace offering OpenAI- and Anthropic-compatible access to 50+ models (including free-tier models) with one-time top-up and no recurring subscription |
+| [SuperToken](https://supertoken.id) | [Link](https://supertoken.id/docs) | Prepaid AI API marketplace offering OpenAI- and Anthropic-compatible access to 50+ models (including free-tier models) with one-time top-up and no recurring subscription |
 
 ## Other AI Tools
 
